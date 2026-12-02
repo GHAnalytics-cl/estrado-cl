@@ -4,7 +4,7 @@
 
 La base es **Qwen3.5-0.8B**, en su versión conversacional oficial. El experimento usa texto y adapta una parte de sus pesos mediante LoRA en Apple Silicon. La comparación usa el mismo fragmento, pregunta y configuración de generación antes y después del ajuste. [Ficha del modelo](https://huggingface.co/Qwen/Qwen3.5-0.8B) · [MLX-LM 0.32.2](https://github.com/ml-explore/mlx-lm/blob/v0.32.2/mlx_lm/LORA.md)
 
-En el único pase histórico de prueba, el adaptador congelado acertó 34/100 frente a 3/100 de la base y registró errores críticos en 21/90 causas. El resultado impide avanzar según el plan. El informe documenta también la corrección de privacidad en la copia del juez. [Resultados del piloto](docs/resultados-piloto.md)
+En el único pase histórico de prueba, el adaptador congelado acertó 34/100 frente a 3/100 de la base y registró errores críticos en 21/90 causas. El resultado impide avanzar según el plan. El informe documenta también la corrección de privacidad en la copia del juez. [Resultados del piloto](docs/resultados-piloto.md) · [Estado y guía para seguir](docs/estado-y-siguientes-pasos.md)
 
 ## Probar los datos de ejemplo
 
